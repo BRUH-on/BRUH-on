@@ -102,7 +102,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/breakout-contribution-graph.svg">
   <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/breakout-contribution-graph.svg" width="100%">
 </picture>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Divider" width="100%"/>
-</div>
