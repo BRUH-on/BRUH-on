@@ -98,9 +98,9 @@
 > Every bug is just a plot twist I haven't understood yet.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/pacman-contribution-graph.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/breakout-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/breakout-contribution-graph.svg">
+  <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/BRUH-on/BRUH-on/output/breakout-contribution-graph.svg" width="100%">
 </picture>
 
 <div align="center">
