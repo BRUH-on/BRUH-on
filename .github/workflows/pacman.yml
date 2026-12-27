@@ -19,6 +19,12 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
+          games: 'breakout'
+
+      - name: apply pastel colour themes
+        run: |
+          sed -i 's/#ebedf0/#fdf0f6/Ig; s/#9be9a8/#ffc2de/Ig; s/#40c463/#ff8ec7/Ig; s/#30a14e/#c77dff/Ig; s/#216e39/#7b4fc9/Ig' dist/breakout-contribution-graph.svg
+          sed -i 's/#161b22/#211b33/Ig; s/#0e4429/#4b2a63/Ig; s/#006d32/#8a4fb5/Ig; s/#26a641/#ff79c6/Ig; s/#39d353/#ffc4e8/Ig' dist/breakout-contribution-graph-dark.svg
 
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
